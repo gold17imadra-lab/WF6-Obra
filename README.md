@@ -114,6 +114,12 @@ Tolerancia baja (0,01 m) y filtro "solucionable en obra" aplicado **después**, 
 - Pendientes sin cifra pública: ACU/ALC (EAAB NS-012, NS-139), ELM/ALP (norma Enel de canalizaciones), TEL (ETB/Movistar/Tigo).
 - Tabla y PDFs de soporte: `07_NORMATIVA/Tabla_separaciones_minimas_WF6.md` (copia en el repo: `docs/normativa/`).
 
+### Resultados V02 (30-nov-2026) — `06_INFORME/Matriz_BIM_WF6_COORD_V02.xlsx`
+- XML: `02_FEDERADO/COORD/V02/WF6_FED_COORD_V02.xml` (27 pruebas, 13.328 choques, 13.328 imágenes). Proceso: `clash/parse2.py` → `ue2.py` → `demanda_clasif.py` → `demanda_excel.py` (trabajo en `_proc_v02/`).
+- Puntos reportados (1 m por prueba): EXI-PRO 151 (Alta 18 · Media 85 · Baja 48) · PRO-PRO 415 (137 · 165 · 113) · SECUENCIA 2.151 (1.127 · 610 · 414).
+- Excluidos (hoja Exclusiones, con imagen): 821 probables conexiones de diseño (tubería que llega a accesorio/cámara/pozo de la misma red; p. ej. 202 de 204 en D01_ACU) · 168 posibles empalmes · 60 duplicados de separación de gas · 3.897 duplicados de S06.
+- Umbrales: 2 cm tolerancia de modelado · 5 cm penetración · 6" red rígida · 12" posible matriz · 0,30 m gas. Pendiente aprobación del director.
+
 ### Anexo de secuencia constructiva (agregado 30-nov) — pruebas S
 No prueban error de diseño sino **necesidad de red provisional / by-pass**: la proyectada ocupa el espacio de una red existente que se retira o traslada y sigue en servicio (costo y plazo). Tipo Estático, tolerancia 0,01 m; mismas reglas que D/DB.
 - S01_ACU: RET_ACU vs ACU · S02_ALC: RET_ALC vs ALC · S03_ELM: RET_ELM + TRA_ELM vs ELM · S04_GAS: RET_GAS vs GAS · S05_TEL: RET_TEL_ETB + MOV + TIGO vs TEL.
