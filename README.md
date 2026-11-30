@@ -109,7 +109,7 @@ Tolerancia baja (0,01 m) y filtro "solucionable en obra" aplicado **después**, 
 
 ### Pruebas de separación normativa (agregadas 30-nov, con fuente de Metro)
 - **DB11–DB14 GASSEP** (GAS vs ALC/ACU/ELM/TEL, Separación 0,30 m): fuente EPLMB-EML-E6-RGA-0001_R0 (E06-4C) p. 5 y compilado L2MB "Redes de servicio" p. 13, citando NTC 3728.
-- **DP01_REDES_vs_PILAS** (Separación 2,00 m): A = todas las PRY_* + INT_*; B = `SET_EST_CIM`. Fuente: compilado L2MB "Redes de servicio" p. 12 ("Línea 1 elevada": traslados ≥ 2 m de bulbos de pilas). Limitación: si el bulbo no está modelado, se mide a la superficie de pila/dado (subestima la distancia exigida; documentarlo).
+- Prueba contra pilas (2 m de bulbos) **descartada 30-nov**: el análisis es solo red vs red (estructura fuera del alcance de Termotécnica).
 - **Profundidad gas** (PE 0,60 m vía / 0,50 m zona verde; acero 1,2 m en cruces — E06-4C p. 5, NTC 3728 / API 1102): no es prueba de Navisworks; se calcula al reprocesar (cota lomo vs superficie PAV/URB).
 - Pendientes sin cifra pública: ACU/ALC (EAAB NS-012, NS-139), ELM/ALP (norma Enel de canalizaciones), TEL (ETB/Movistar/Tigo).
 - Tabla y PDFs de soporte: `07_NORMATIVA/Tabla_separaciones_minimas_WF6.md` (copia en el repo: `docs/normativa/`).

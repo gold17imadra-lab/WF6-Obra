@@ -8,7 +8,7 @@ Estado: **Confirmado** = cifra textual en documento publicado de Metro/IDU · **
 | GAS vs cualquier red (incluida otra de gas) | Distancia mínima | **0,30 m** | EPLMB-EML-E6-RGA-0001_R0 (E06-4C), p. 5 · L2MB Redes de servicio, p. 13 ("Línea 1 elevada") — citan NTC 3728 | Confirmado |
 | GAS PE | Profundidad mínima | **0,60 m en vía / 0,50 m zona verde y espacio público** | E06-4C p. 5 · L2MB Redes de servicio p. 12–13 — NTC 3728 | Confirmado |
 | GAS acero | Profundidad en cruces | **1,2 m** (si es menor: profundizar y proteger) | E06-4C p. 5 · L2MB Redes de servicio p. 10 y 13 — API 1102 | Confirmado |
-| Redes trasladadas vs pilas | Distancia a bulbos de pilas | **≥ 2 m** | L2MB Redes de servicio p. 12 ("Línea 1 elevada") | Confirmado |
+| Redes trasladadas vs pilas | Distancia a bulbos de pilas | **≥ 2 m** | L2MB Redes de servicio p. 12 ("Línea 1 elevada") | Confirmado — no se usa (análisis solo red vs red) |
 | ACU / ALC vs otras redes | Cruces e interferencias; distancias mínimas a otros servicios | Pendiente | EAAB NS-012 (cruces e interferencias) y NS-139 (derecho de vía). IDU-EAAB Normas SISTEC p. 2, 10, 13: exige respetar distancias mínimas con otras redes | Pendiente (pedir NS-012 / NS-139 al portal SISTEC EAAB) |
 | ACU / ALC | Corredor libre de otros servicios para mantenimiento | Exigido (sin cifra) | IDU-EAAB Normas SISTEC p. 14 | Confirmado (cualitativo) |
 | ELM / ALP | Separación canalizaciones subterráneas | Pendiente | E06-4B p. 8 y 34 remiten a RETIE, NTC 2050 y normas Enel Colombia | Pendiente (norma Enel de canalizaciones) |
