@@ -114,6 +114,12 @@ Tolerancia baja (0,01 m) y filtro "solucionable en obra" aplicado **después**, 
 - Pendientes sin cifra pública: ACU/ALC (EAAB NS-012, NS-139), ELM/ALP (norma Enel de canalizaciones), TEL (ETB/Movistar/Tigo).
 - Tabla y PDFs de soporte: `07_NORMATIVA/Tabla_separaciones_minimas_WF6.md` (copia en el repo: `docs/normativa/`).
 
+### Anexo de secuencia constructiva (agregado 30-nov) — pruebas S
+No prueban error de diseño sino **necesidad de red provisional / by-pass**: la proyectada ocupa el espacio de una red existente que se retira o traslada y sigue en servicio (costo y plazo). Tipo Estático, tolerancia 0,01 m; mismas reglas que D/DB.
+- S01_ACU: RET_ACU vs ACU · S02_ALC: RET_ALC vs ALC · S03_ELM: RET_ELM + TRA_ELM vs ELM · S04_GAS: RET_GAS vs GAS · S05_TEL: RET_TEL_ETB + MOV + TIGO vs TEL.
+- S06_CRUZADA: todas las RET_* + TRA_ELM vs todas las proyectadas (ALC+ACU+ELM+GAS+TEL); al reprocesar se quitan los pares de la misma disciplina (ya están en S01–S05).
+- Por punto: confirmar en plano que la red se retira/traslada y que está en servicio; estimar provisional/by-pass requerido.
+
 ### Niveles propuestos
 - **N1 (alta defensa para reclamo):** estructuras (MANHOLE|SUMP|BOX|CÁMARA|POZO|VALVE|CS27|T13|VAULT), ALC gravedad, diámetro ≥ 0,15 m, o contacto con gas.
 - **N2 (anexo, resoluble en obra):** separación gas, flexibles, penetración < 5 cm.
