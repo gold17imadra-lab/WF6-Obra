@@ -119,6 +119,7 @@ No prueban error de diseño sino **necesidad de red provisional / by-pass**: la 
 - S01_ACU: RET_ACU vs ACU · S02_ALC: RET_ALC vs ALC · S03_ELM: RET_ELM + TRA_ELM vs ELM · S04_GAS: RET_GAS vs GAS · S05_TEL: RET_TEL_ETB + MOV + TIGO vs TEL.
 - S06_CRUZADA: todas las RET_* + TRA_ELM vs todas las proyectadas (ALC+ACU+ELM+GAS+TEL); al reprocesar se quitan los pares de la misma disciplina (ya están en S01–S05).
 - Por punto: confirmar en plano que la red se retira/traslada y que está en servicio; estimar provisional/by-pass requerido.
+- **Inventario RET/TRA para verificación en campo** (30-nov): Metro debía retirar las redes RET y algunas siguen en sitio. Se arma inventario de **todos** los elementos RET_* y TRA_ELM (no solo los que chocan) desde el IFC: red, operador, diámetro, longitud, UE, abscisa, costado, calle, GUID; con columnas de campo (¿existe?, ¿en servicio?, foto, apique, fecha, responsable). Distinguir red matriz (TAR, a cargo de EMB) vs secundaria (a cargo del Concesionario), porque define a quién se le reclama.
 
 ### Niveles propuestos
 - **N1 (alta defensa para reclamo):** estructuras (MANHOLE|SUMP|BOX|CÁMARA|POZO|VALVE|CS27|T13|VAULT), ALC gravedad, diámetro ≥ 0,15 m, o contacto con gas.
