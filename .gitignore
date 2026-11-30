@@ -1,0 +1,7 @@
+*.rvt
+*.nwd
+*.nwc
+*.nwf
+*.zip
+*.dxf
+__pycache__/

@@ -1,0 +1,1116 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<exchange xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://download.autodesk.com/us/navisworks/schemas/nw-exchange-12.0.xsd" units="ft" filename="" filepath="">
+  <viewpoints>
+    <viewfolder name="WF6_CORTES_OFICIO_1130" guid="684ccda6-cb25-40e0-a7be-bfa457a68493">
+    <viewfolder name="1 Transversales" guid="4be157c7-77d9-4f4e-b18d-d4d089b0b66d">
+      <view name="T01 AP-0350 | UE 235 | K22+013 Occ | transversal" guid="99bcaf2d-b022-41ff-a227-8c1dc937fa04">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="91.863520">
+            <position><pos3f x="333581.312266" y="350397.448102" z="8390.280780"/></position>
+            <rotation><quaternion a="0.7043701820" b="-0.0621501948" c="-0.0621501948" d="0.7043701820"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="403656.515497">
+                <vec3f x="0.1751069762" y="0.9845494131" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-403660.452505">
+                <vec3f x="-0.1751069762" y="-0.9845494131" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-267152.268610">
+                <vec3f x="-0.9845494131" y="0.1751069762" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="266988.226610">
+                <vec3f x="0.9845494131" y="-0.1751069762" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8372.236160">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8408.325400">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="T02 AP-0343 | UE 235 | K21+963 Ori | transversal" guid="80e02598-927d-4eec-a6fe-b8cd8221e23e">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="91.863520">
+            <position><pos3f x="333716.543920" y="350204.715798" z="8393.743707"/></position>
+            <rotation><quaternion a="0.7041148276" b="-0.0649793005" c="-0.0649793005" d="0.7041148276"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="405624.507604">
+                <vec3f x="0.1830115558" y="0.9831107620" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-405628.444612">
+                <vec3f x="-0.1830115558" y="-0.9831107620" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-264070.836928">
+                <vec3f x="-0.9831107620" y="0.1830115558" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="263906.794928">
+                <vec3f x="0.9831107620" y="-0.1830115558" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8375.699087">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8411.788327">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="T03 AP-0367 | UE 235 | K22+090 Occ | transversal" guid="5f4cbabf-eaef-40fb-b61f-5d7ee5240f74">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="91.863520">
+            <position><pos3f x="333861.907144" y="350671.239127" z="8391.089507"/></position>
+            <rotation><quaternion a="0.6626352539" b="0.2468086714" c="0.2468086714" d="0.6626352539"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="47083.240465">
+                <vec3f x="-0.6541765066" y="0.7563419188" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-47087.177473">
+                <vec3f x="0.6541765066" y="-0.7563419188" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-481996.662660">
+                <vec3f x="-0.7563419188" y="-0.6541765066" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="481832.620660">
+                <vec3f x="0.7563419188" y="0.6541765066" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8373.044887">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8409.134127">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="T04 AP-0311 | UE 235 | K21+726 Occ | transversal" guid="02d020cf-e145-4eea-9bac-b706783ca2ab">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="91.863520">
+            <position><pos3f x="333374.445877" y="349507.540864" z="8404.242395"/></position>
+            <rotation><quaternion a="0.6979858381" b="-0.1132067567" c="-0.1132067567" d="0.6979858381"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="437219.818481">
+                <vec3f x="0.3160668520" y="0.9487369209" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-437223.755489">
+                <vec3f x="-0.3160668520" y="-0.9487369209" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-205898.918114">
+                <vec3f x="-0.9487369209" y="0.3160668520" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="205734.876114">
+                <vec3f x="0.9487369209" y="-0.3160668520" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8386.197775">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8422.287015">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="T05 AP-0180 | UE 240 | K20+708 Occ | transversal" guid="f3eede9b-651d-479a-bc73-08bded175521">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="91.863520">
+            <position><pos3f x="332457.671177" y="346298.670009" z="8413.902828"/></position>
+            <rotation><quaternion a="0.7039567632" b="-0.0666699003" c="-0.0666699003" d="0.7039567632"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="402814.731447">
+                <vec3f x="0.1877309089" y="0.9822204976" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-402818.668455">
+                <vec3f x="-0.1877309089" y="-0.9822204976" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-261617.796123">
+                <vec3f x="-0.9822204976" y="0.1877309089" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="261453.754123">
+                <vec3f x="0.9822204976" y="-0.1877309089" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8395.858208">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8431.947448">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="T06 AP-0181 | UE 240 | K20+711 Ori | transversal" guid="da59c9a0-81d0-4503-90de-abd725d4270d">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="91.863520">
+            <position><pos3f x="332637.210173" y="346271.728142" z="8418.330322"/></position>
+            <rotation><quaternion a="0.7039567632" b="-0.0666699003" c="-0.0666699003" d="0.7039567632"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="402821.973611">
+                <vec3f x="0.1877309089" y="0.9822204976" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-402825.910619">
+                <vec3f x="-0.1877309089" y="-0.9822204976" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-261799.200826">
+                <vec3f x="-0.9822204976" y="0.1877309089" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="261635.158826">
+                <vec3f x="0.9822204976" y="-0.1877309089" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8400.285702">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8436.374942">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="T07 AP-0171 | UE 240 | K20+607 Ori | transversal" guid="51f2eac0-4984-4c91-9b4b-2bcd1122292e">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="91.863520">
+            <position><pos3f x="332597.984471" y="345934.813275" z="8415.725335"/></position>
+            <rotation><quaternion a="0.7042338210" b="-0.0636767258" c="-0.0636767258" d="0.7042338210"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="400243.799290">
+                <vec3f x="0.1793732158" y="0.9837810983" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-400247.736298">
+                <vec3f x="-0.1793732158" y="-0.9837810983" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-265234.191566">
+                <vec3f x="-0.9837810983" y="0.1793732158" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="265070.149566">
+                <vec3f x="0.9837810983" y="-0.1793732158" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8397.680715">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8433.769955">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="T08 AP-0163 | UE 240 | K20+520 Occ | transversal" guid="d002549b-c1c8-4dfc-af73-0be4c2d3210d">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="91.863520">
+            <position><pos3f x="332401.564583" y="345680.022819" z="8411.404469"/></position>
+            <rotation><quaternion a="0.7042338210" b="-0.0636767258" c="-0.0636767258" d="0.7042338210"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="399957.908788">
+                <vec3f x="0.1793732158" y="0.9837810983" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-399961.845796">
+                <vec3f x="-0.1793732158" y="-0.9837810983" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-265086.659976">
+                <vec3f x="-0.9837810983" y="0.1793732158" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="264922.617976">
+                <vec3f x="0.9837810983" y="-0.1793732158" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8393.359849">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8429.449089">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="T09 AP-0044 | UE 242 | K19+521 Ori | transversal" guid="8fc8be02-6477-4e28-8273-3cf4977778e0">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="91.863520">
+            <position><pos3f x="331956.413949" y="342430.635351" z="8412.090164"/></position>
+            <rotation><quaternion a="0.7042662706" b="-0.0633168235" c="-0.0633168235" d="0.7042662706"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="396410.161841">
+                <vec3f x="0.1783676126" y="0.9839639194" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-396414.098849">
+                <vec3f x="-0.1783676126" y="-0.9839639194" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-265636.620243">
+                <vec3f x="-0.9839639194" y="0.1783676126" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="265472.578243">
+                <vec3f x="0.9839639194" y="-0.1783676126" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8394.045544">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8430.134784">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="T10 AP-0083 | UE 242 | K19+855 Occ | transversal" guid="3eaf7708-6612-41ce-886e-928e00666d8d">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="91.863520">
+            <position><pos3f x="332017.022614" y="343531.622686" z="8404.412999"/></position>
+            <rotation><quaternion a="0.7041739856" b="-0.0643350450" c="-0.0643350450" d="0.7041739856"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="398270.169653">
+                <vec3f x="0.1812122602" y="0.9834440079" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-398274.106661">
+                <vec3f x="-0.1812122602" y="-0.9834440079" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-264350.030634">
+                <vec3f x="-0.9834440079" y="0.1812122602" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="264185.988634">
+                <vec3f x="0.9834440079" y="-0.1812122602" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8386.368379">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8422.457619">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="T11 AP-0076 | UE 242 | K19+848 Ori | transversal" guid="e8335990-e0fe-4cc6-8db6-0e6d35522295">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="91.863520">
+            <position><pos3f x="332139.069295" y="343486.107545" z="8407.582290"/></position>
+            <rotation><quaternion a="0.7041739856" b="-0.0643350450" c="-0.0643350450" d="0.7041739856"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="398247.524414">
+                <vec3f x="0.1812122602" y="0.9834440079" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-398251.461422">
+                <vec3f x="-0.1812122602" y="-0.9834440079" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-264478.304614">
+                <vec3f x="-0.9834440079" y="0.1812122602" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="264314.262614">
+                <vec3f x="0.9834440079" y="-0.1812122602" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8389.537670">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8425.626910">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="T12 AP-0051 | UE 242 | K19+621 Occ | transversal" guid="b35b29e2-5749-4b39-8892-234d765d9a64">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="91.863520">
+            <position><pos3f x="331872.488154" y="342778.373434" z="8407.910374"/></position>
+            <rotation><quaternion a="0.7041739856" b="-0.0643350450" c="-0.0643350450" d="0.7041739856"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="397503.199774">
+                <vec3f x="0.1812122602" y="0.9834440079" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-397507.136782">
+                <vec3f x="-0.1812122602" y="-0.9834440079" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-264344.387084">
+                <vec3f x="-0.9834440079" y="0.1812122602" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="264180.345084">
+                <vec3f x="0.9834440079" y="-0.1812122602" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8389.865754">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8425.954994">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+    </viewfolder>
+    <viewfolder name="2 Longitudinales" guid="92ab9f41-2bc4-4989-83a0-92d0d239a37c">
+      <view name="L01 AP-0350 | UE 235 | K21+978-K22+048 Occ | longitudinal" guid="faec3fbc-1edf-4ca9-b761-3da41bc86289">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="131.233600">
+            <position><pos3f x="333885.684031" y="350609.900192" z="8390.280780"/></position>
+            <rotation><quaternion a="0.5420117564" b="0.4541181079" c="0.4541181079" d="0.5420117564"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="403543.654601">
+                <vec3f x="0.1751069762" y="0.9845494131" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-403773.313401">
+                <vec3f x="-0.1751069762" y="-0.9845494131" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-267083.370970">
+                <vec3f x="-0.9845494131" y="0.1751069762" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="267057.124250">
+                <vec3f x="0.9845494131" y="-0.1751069762" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8372.236160">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8408.325400">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="L02 AP-0343 | UE 235 | K21+928-K21+998 Ori | longitudinal" guid="a2788d71-93c8-4c65-b832-3143c1141dd4">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="131.233600">
+            <position><pos3f x="334022.612780" y="350414.715597" z="8393.743707"/></position>
+            <rotation><quaternion a="0.5438316734" b="0.4519370654" c="0.4519370654" d="0.5438316734"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="405511.646708">
+                <vec3f x="0.1830115558" y="0.9831107620" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-405741.305508">
+                <vec3f x="-0.1830115558" y="-0.9831107620" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-264001.939288">
+                <vec3f x="-0.9831107620" y="0.1830115558" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="263975.692568">
+                <vec3f x="0.9831107620" y="-0.1830115558" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8375.699087">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8411.788327">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="L03 AP-0367 | UE 235 | K22+055-K22+125 Occ | longitudinal" guid="7d412bd5-fdc4-4b4d-8a17-5f14b53cff83">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="131.233600">
+            <position><pos3f x="333888.722214" y="351041.453948" z="8391.089507"/></position>
+            <rotation><quaternion a="0.2940337963" b="0.6430739667" c="0.6430739667" d="0.2940337963"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="46970.379569">
+                <vec3f x="-0.6541765066" y="0.7563419188" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-47200.038369">
+                <vec3f x="0.6541765066" y="-0.7563419188" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-481927.765020">
+                <vec3f x="-0.7563419188" y="-0.6541765066" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="481901.518300">
+                <vec3f x="0.7563419188" y="0.6541765066" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8373.044887">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8409.134127">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="L04 AP-0311 | UE 235 | K21+691-K21+761 Occ | longitudinal" guid="dcfbd9a4-0dff-40cb-83a9-36ed6a7b6d73">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="131.233600">
+            <position><pos3f x="333706.415382" y="349673.596005" z="8404.242395"/></position>
+            <rotation><quaternion a="0.5735997847" b="0.4135012539" c="0.4135012539" d="0.5735997847"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="437106.957585">
+                <vec3f x="0.3160668520" y="0.9487369209" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-437336.616385">
+                <vec3f x="-0.3160668520" y="-0.9487369209" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-205830.020474">
+                <vec3f x="-0.9487369209" y="0.3160668520" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="205803.773754">
+                <vec3f x="0.9487369209" y="-0.3160668520" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8386.197775">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8422.287015">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="L05 AP-0180 | UE 240 | K20+673-K20+743 Occ | longitudinal" guid="0d595453-548d-4b10-88aa-c78fa984d7e7">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="131.233600">
+            <position><pos3f x="332764.745047" y="346507.197467" z="8413.902828"/></position>
+            <rotation><quaternion a="0.5449153395" b="0.4506298623" c="0.4506298623" d="0.5449153395"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="402701.870551">
+                <vec3f x="0.1877309089" y="0.9822204976" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-402931.529351">
+                <vec3f x="-0.1877309089" y="-0.9822204976" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-261548.898483">
+                <vec3f x="-0.9822204976" y="0.1877309089" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="261522.651763">
+                <vec3f x="0.9822204976" y="-0.1877309089" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8395.858208">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8431.947448">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="L06 AP-0181 | UE 240 | K20+676-K20+746 Ori | longitudinal" guid="081f2328-98c9-4fcb-a79f-5381e71ad6bf">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="131.233600">
+            <position><pos3f x="332944.284042" y="346480.255599" z="8418.330322"/></position>
+            <rotation><quaternion a="0.5449153395" b="0.4506298623" c="0.4506298623" d="0.5449153395"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="402709.112715">
+                <vec3f x="0.1877309089" y="0.9822204976" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-402938.771515">
+                <vec3f x="-0.1877309089" y="-0.9822204976" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-261730.303186">
+                <vec3f x="-0.9822204976" y="0.1877309089" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="261704.056466">
+                <vec3f x="0.9822204976" y="-0.1877309089" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8400.285702">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8436.374942">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="L07 AP-0171 | UE 240 | K20+572-K20+642 Ori | longitudinal" guid="64710843-4fce-473a-963d-bf761db77ee4">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="131.233600">
+            <position><pos3f x="332903.274327" y="346145.943960" z="8415.725335"/></position>
+            <rotation><quaternion a="0.5429947550" b="0.4529422657" c="0.4529422657" d="0.5429947550"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="400130.938394">
+                <vec3f x="0.1793732158" y="0.9837810983" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-400360.597194">
+                <vec3f x="-0.1793732158" y="-0.9837810983" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-265165.293926">
+                <vec3f x="-0.9837810983" y="0.1793732158" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="265139.047206">
+                <vec3f x="0.9837810983" y="-0.1793732158" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8397.680715">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8433.769955">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="L08 AP-0163 | UE 240 | K20+485-K20+555 Occ | longitudinal" guid="efbf3626-4103-4ca4-ac47-3a8d27a744aa">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="131.233600">
+            <position><pos3f x="332706.854439" y="345891.153503" z="8411.404469"/></position>
+            <rotation><quaternion a="0.5429947550" b="0.4529422657" c="0.4529422657" d="0.5429947550"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="399845.047892">
+                <vec3f x="0.1793732158" y="0.9837810983" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-400074.706692">
+                <vec3f x="-0.1793732158" y="-0.9837810983" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-265017.762336">
+                <vec3f x="-0.9837810983" y="0.1793732158" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="264991.515616">
+                <vec3f x="0.9837810983" y="-0.1793732158" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8393.359849">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8429.449089">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="L09 AP-0044 | UE 242 | K19+486-K19+556 Ori | longitudinal" guid="bbcacba3-b98f-40c1-ad4d-ea060afb7df9">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="131.233600">
+            <position><pos3f x="332261.487852" y="342642.077958" z="8412.090164"/></position>
+            <rotation><quaternion a="0.5427632109" b="0.4532197004" c="0.4532197004" d="0.5427632109"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="396297.300945">
+                <vec3f x="0.1783676126" y="0.9839639194" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-396526.959745">
+                <vec3f x="-0.1783676126" y="-0.9839639194" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-265567.722603">
+                <vec3f x="-0.9839639194" y="0.1783676126" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="265541.475883">
+                <vec3f x="0.9839639194" y="-0.1783676126" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8394.045544">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8430.134784">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="L10 AP-0083 | UE 242 | K19+820-K19+890 Occ | longitudinal" guid="b9f62a0b-48c0-43be-94b7-48934413d901">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="131.233600">
+            <position><pos3f x="332322.706684" y="343742.182207" z="8404.412999"/></position>
+            <rotation><quaternion a="0.5434179469" b="0.4524344538" c="0.4524344538" d="0.5434179469"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="398157.308757">
+                <vec3f x="0.1812122602" y="0.9834440079" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-398386.967557">
+                <vec3f x="-0.1812122602" y="-0.9834440079" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-264281.132994">
+                <vec3f x="-0.9834440079" y="0.1812122602" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="264254.886274">
+                <vec3f x="0.9834440079" y="-0.1812122602" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8386.368379">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8422.457619">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="L11 AP-0076 | UE 242 | K19+813-K19+883 Ori | longitudinal" guid="83d32031-5bd9-452b-80f8-c22d86149d7c">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="131.233600">
+            <position><pos3f x="332444.753365" y="343696.667065" z="8407.582290"/></position>
+            <rotation><quaternion a="0.5434179469" b="0.4524344538" c="0.4524344538" d="0.5434179469"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="398134.663518">
+                <vec3f x="0.1812122602" y="0.9834440079" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-398364.322318">
+                <vec3f x="-0.1812122602" y="-0.9834440079" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-264409.406974">
+                <vec3f x="-0.9834440079" y="0.1812122602" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="264383.160254">
+                <vec3f x="0.9834440079" y="-0.1812122602" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8389.537670">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8425.626910">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+      <view name="L12 AP-0051 | UE 242 | K19+586-K19+656 Occ | longitudinal" guid="57bc45d3-f850-47ec-9381-428e78a9c957">
+        <viewpoint render="shaded">
+          <camera projection="ortho" near="0.1000000000" far="2000.0000000000" aspect="1.7777777778" height="131.233600">
+            <position><pos3f x="332178.172224" y="342988.932955" z="8407.910374"/></position>
+            <rotation><quaternion a="0.5434179469" b="0.4524344538" c="0.4524344538" d="0.5434179469"/></rotation>
+          </camera>
+          <up><vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/></up>
+        </viewpoint>
+        <clipplaneset linked="0" current="0" mode="planes" enabled="1">
+          <range><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></range>
+          <clipplanes>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="397390.338878">
+                <vec3f x="0.1812122602" y="0.9834440079" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-397619.997678">
+                <vec3f x="-0.1812122602" y="-0.9834440079" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-264275.489444">
+                <vec3f x="-0.9834440079" y="0.1812122602" z="0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="264249.242724">
+                <vec3f x="0.9834440079" y="-0.1812122602" z="-0.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="8389.865754">
+                <vec3f x="0.0000000000" y="0.0000000000" z="1.0000000000"/>
+              </plane>
+            </clipplane>
+            <clipplane state="enabled" distance="0.0000000000" alignment="custom">
+              <plane distance="-8425.954994">
+                <vec3f x="0.0000000000" y="0.0000000000" z="-1.0000000000"/>
+              </plane>
+            </clipplane>
+          </clipplanes>
+          <box><box3f><min><pos3f x="1.0000000000" y="1.0000000000" z="1.0000000000"/></min><max><pos3f x="0.0000000000" y="0.0000000000" z="0.0000000000"/></max></box3f></box>
+          <box-rotation><rotation><quaternion a="0.0000000000" b="0.0000000000" c="0.0000000000" d="1.0000000000"/></rotation></box-rotation>
+        </clipplaneset>
+      </view>
+    </viewfolder>
+    </viewfolder>
+  </viewpoints>
+</exchange>

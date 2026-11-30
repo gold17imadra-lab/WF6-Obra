@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redes y programación WF6</title>
+<meta name="description" content="Coordinación BIM de redes e interferencias y programación semanal de obra · Metro Línea 1 Bogotá, Tramo 6 (Av. Caracas).">
+<link rel="canonical" href="https://wf6-obra.pages.dev/">
+<link rel="icon" type="image/png" href="/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WF6 · Termotécnica Coindustrial">
+<meta property="og:locale" content="es_CO">
+<meta property="og:url" content="https://wf6-obra.pages.dev/">
+<meta property="og:title" content="Redes y programación de obra WF6">
+<meta property="og:description" content="Coordinación BIM de redes e interferencias y programación semanal de obra · Metro Línea 1 Bogotá, Tramo 6 (Av. Caracas).">
+<meta property="og:image" content="https://wf6-obra.pages.dev/og.png">
+<meta property="og:image:secure_url" content="https://wf6-obra.pages.dev/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Coordinación de redes y programación de obra WF6 – Metro Línea 1 Bogotá">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Redes y programación de obra WF6">
+<meta name="twitter:description" content="Coordinación BIM de redes e interferencias y programación semanal de obra · Metro Línea 1 Bogotá, Tramo 6 (Av. Caracas).">
+<meta name="twitter:image" content="https://wf6-obra.pages.dev/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+html{scrollbar-width:thin;scrollbar-color:#b9c6ea transparent}::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:#c3cfee;border-radius:10px;border:3px solid transparent;background-clip:padding-box}::-webkit-scrollbar-thumb:hover{background:#8fa4d8;background-clip:padding-box;border:3px solid transparent}
+#plan{touch-action:none;cursor:grab}
+/* VOICE: sereno, preciso, de estudio de diseño — mucho aire, números grandes y finos, nada grita salvo el riesgo.
+   IDEA: una consola de coordinación hecha de vidrio sobre un cielo azul difuso: la planta del corredor como pieza central.
+   PICTURE: la planta del frente WF6 de lado a lado en un panel de vidrio, con la ficha 3D debajo.
+   COLOUR and TYPE: azul real #2747C9 y azul Termotécnica #1F3864 sobre blanco y gris niebla; negro para lo crítico; Artifakt Element con Inter de respaldo, pesos 300–600.
+   LAYOUT: héroe de vidrio con título grande y marca de agua "WF6", pestañas en píldora, filtros de vidrio fijos, tarjetas de vidrio, aviso en letra pequeña al pie. */
+:root{color-scheme:light;
+--f:"Artifakt Element","Artifakt Element Light",Inter,system-ui,sans-serif;
+--ink:#0b1020;--ink2:#3b4560;--mute:#7b86a0;--line:#ffffffb3;--hair:#d9e1f0;
+--acc:#2747C9;--navy:#1F3864;--deep:#0d1b3d;--mid:#5f7fe0;--sky:#a9bdf0;--pale:#e9effc;--black:#0b1020;
+--glass:#ffffff9e;--glass2:#ffffffd1;--sh:0 1px 1px #1a2b6608,0 13px 34px #2747c912;--r:21px;
+--s1:8px;--s2:13px;--s3:21px;--s4:34px;--s5:55px;--t1:15px;--t2:24px;--t3:39px;--t4:63px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;color:var(--ink);font:15px/1.55 var(--f);font-weight:400;overflow-x:clip;-webkit-font-smoothing:antialiased;min-height:100vh;
+background:radial-gradient(700px 600px at 100% 30%,#5f7fe02e,transparent 70%),radial-gradient(900px 700px at 85% 95%,#2747c933,transparent 70%),radial-gradient(800px 600px at 0% 80%,#a9bdf066,transparent 70%),linear-gradient(180deg,#eef3fd,#f7f9fe 40%,#eef2fb);background-attachment:fixed}
+
+body>*{position:relative;z-index:1}
+h1,h2,h3,h4{margin:0;font-weight:500;letter-spacing:-.015em;line-height:1.1}
+button,select,input{font:inherit;color:inherit}
+.wrap{max-width:1360px;margin:0 auto;padding:0 max(2.4vw,14px)}
+/* héroe: banda completa, azul profundo arriba que se difumina hacia abajo */
+.hero{position:relative;padding:var(--s4) 0 var(--s5);background:linear-gradient(180deg,#081544 0%,#10257e 22%,#1f3fbf 44%,#3d5fd6 60%,#8ea6ec 78%,#dce5fa 92%,#eef3fd00 100%)}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(600px 320px at 85% 20%,#6d8ae655,transparent 70%),radial-gradient(500px 300px at 10% 0%,#00000033,transparent 70%);pointer-events:none}
+.hb{position:relative;color:#fff}
+.hb:after{content:"WF6";position:absolute;right:0;top:calc(var(--s5) * 1.2);font:600 calc(var(--t4) * 2.618)/1 var(--f);color:transparent;-webkit-text-stroke:1px #ffffff40;letter-spacing:-.05em;pointer-events:none}
+.hrow{display:flex;justify-content:space-between;align-items:center;gap:var(--s3);flex-wrap:wrap;position:relative;z-index:1}
+.logo{background:#fff;border-radius:var(--s2);padding:4px 6px;display:flex;box-shadow:0 8px 21px #0004;overflow:hidden}.logo img{height:40px;display:block}
+.search{position:relative;flex:0 1 calc(var(--s5) * 7.6)}.search input{width:100%;background:#ffffff1f;border:1px solid #ffffff55;border-radius:999px;padding:11px 16px 11px 40px;color:#fff;font-size:14px;outline:none;backdrop-filter:blur(10px)}
+.search input::placeholder{color:#d7e0ff}.search input:focus{background:#ffffff33;border-color:#fff}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);z-index:2;pointer-events:none}
+.tt{margin:var(--s4) 0 var(--s4);max-width:calc(var(--s5) * 14);position:relative;z-index:1}
+.tt h1{font-size:clamp(30px,4.4vw,var(--t4));font-weight:300;line-height:1.02;letter-spacing:-.03em}.tt h1 b{font-weight:600}
+.tt p{margin:var(--s2) 0 0;color:#dfe6ff;font-size:13.5px;font-weight:300;display:flex;gap:var(--s1);flex-wrap:wrap;align-items:center}
+.pill{border:1px solid #ffffff8c;border-radius:999px;padding:3px 12px;font-size:11.5px;letter-spacing:.06em}
+.tabs{display:inline-flex;gap:4px;background:#ffffffa6;border:1px solid #ffffffcc;border-radius:999px;padding:5px;position:relative;z-index:1;max-width:100%;overflow-x:auto;backdrop-filter:blur(14px);box-shadow:0 8px 34px #2747c926}
+.tabs a{color:var(--navy);text-decoration:none;padding:9px 18px;font-size:13.5px;font-weight:500;border-radius:999px;display:flex;align-items:center;gap:8px;min-height:42px;white-space:nowrap;flex:none}
+.tabs a.on{background:var(--acc);color:#fff;box-shadow:0 6px 18px #2747c955}
+.tabs a b{font-weight:600;font-size:11px;background:#2747c91a;color:var(--acc);border-radius:999px;padding:1px 8px}.tabs a.on b{background:#ffffff33;color:#fff}
+/* filtros */
+.filters{position:sticky;top:var(--s1);z-index:20;margin-top:calc(var(--s4) * -1);margin-bottom:var(--s1)}
+.fb{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--s2) var(--s2);align-items:end;padding:var(--s2) var(--s3);border-radius:var(--r);background:var(--glass2);border:1px solid var(--line);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:var(--sh)}
+.fb .wide{grid-column:span 3;order:2}.fb .wide2{grid-column:span 3;order:2}.fb .btn.ghost{width:100%}
+.f{display:flex;flex-direction:column;gap:4px}.f label{font-size:10.5px;color:var(--mute);font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.f select{border:1px solid var(--hair);background:#ffffffe6;border-radius:var(--s2);padding:8px 10px;min-height:40px;font-size:13.5px;width:100%}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--hair);background:#ffffffd9;border-radius:999px;padding:7px 13px;font-size:13px;cursor:pointer;min-height:38px;display:inline-flex;align-items:center;gap:7px;transition:all .15s}
+.chip:hover{border-color:var(--mid)}.chip.on{background:var(--acc);border-color:var(--acc);color:#fff;box-shadow:0 4px 14px #2747c940}
+.chip i{width:8px;height:8px;border-radius:50%;display:inline-block}.chip.on i{outline:1.5px solid #fff}
+.btn{border:1px solid var(--acc);background:var(--acc);color:#fff;border-radius:999px;padding:8px 16px;cursor:pointer;font-weight:500;font-size:13px;min-height:40px}
+.btn.ghost{background:#ffffffd9;color:var(--acc);border-color:var(--hair)}.btn.ghost:hover{border-color:var(--mid)}.btn:disabled{opacity:.4;cursor:default}
+.btn:focus-visible,.chip:focus-visible,select:focus-visible,input:focus-visible,.tabs a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--mid);outline-offset:2px}
+/* bloques */
+section{padding-block:var(--s3)}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s2);flex-wrap:wrap;margin-bottom:var(--s4)}
+.sh h2{font-size:var(--t2);font-weight:500;color:var(--ink);display:flex;align-items:center;gap:10px}.sh h2:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px #2747c91f}
+.sh p{margin:8px 0 0 19px;color:var(--mute);font-size:13px;max-width:820px}
+.tag{font-size:11.5px;color:var(--acc);background:#ffffffd9;border:1px solid var(--hair);border-radius:999px;padding:5px 12px;font-weight:500}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding:var(--s3) var(--s1)}
+
+.kpi{padding:2px 18px;border-left:1px solid var(--hair)}.kpi:first-child{border-left:0}
+.kpi b{font-weight:300;font-size:clamp(28px,3vw,var(--t3));line-height:1;color:var(--c,var(--ink));display:block;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.kpi span{font-size:12px;color:var(--ink2);font-weight:500;display:block;margin-top:8px}.kpi small{color:var(--mute);font-size:11.5px}
+/* planta */
+.plan{overflow:hidden}
+.lay{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px;padding:13px 18px;border-bottom:1px solid var(--hair);align-items:center;background:#ffffff66}
+.lay .lt{font-size:10.5px;letter-spacing:.12em;color:var(--mute);font-weight:600;text-transform:uppercase;white-space:nowrap}
+.lay .lr{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ly{border:1px solid var(--hair);background:#fff;border-radius:999px;padding:5px 11px 5px 9px;font-size:12.5px;cursor:pointer;display:inline-flex;align-items:center;gap:7px;color:var(--ink);transition:all .15s;min-height:32px}
+.ly s{width:18px;height:0;border-top:3px solid var(--c);border-radius:2px;display:inline-block}
+.ly s.d{border-top-style:dashed;border-top-width:2px}.ly s.t{border-top-width:1.5px;opacity:.7}
+.ly:hover{border-color:var(--mid)}.ly:not(.on){opacity:.45;background:#ffffff80}.ly:not(.on) s{filter:grayscale(1)}
+.ly.lyx,.ly.lyx:not(.on){opacity:1;color:var(--acc);border-style:dashed;padding:5px 11px;background:#fff}
+.ly.busy:after{content:"";width:10px;height:10px;border:1.5px solid var(--hair);border-top-color:var(--acc);border-radius:50%;animation:sp .8s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.laytog{display:none}
+@media(max-width:640px){.lay{grid-template-columns:minmax(0,1fr)}.lay .lt{margin-top:4px}.laytog{display:inline-flex;justify-self:start}.lay:not(.open)>:not(.laytog){display:none}#planF.fig{height:420px}}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid var(--hair)}
+.ph b{font-size:11.5px;letter-spacing:.12em;color:var(--acc);font-weight:600}
+.leg{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--ink2)}.leg i{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:6px;vertical-align:0}
+.fig{position:relative;aspect-ratio:2.618;min-height:300px;max-height:560px;background:linear-gradient(180deg,#ffffff8c,#f4f7ff8c)}
+.fig canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}.fig canvas:active{cursor:grabbing}
+.tip{position:absolute;pointer-events:none;background:#0b1020e6;color:#fff;font-size:12px;padding:7px 11px;border-radius:10px;white-space:nowrap;z-index:5;display:none;backdrop-filter:blur(6px)}
+.pf{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:10px 18px;border-top:1px solid var(--hair);font-size:12px;color:var(--mute)}
+/* ficha */
+.ficha{display:grid;grid-template-columns:minmax(0,38.2fr) minmax(0,61.8fr);overflow:hidden;margin-top:var(--s3)}
+.ficha .img{aspect-ratio:1;background:#dfe6f5 no-repeat;cursor:zoom-in;position:relative;margin:var(--s3);border-radius:16px;overflow:hidden;box-shadow:0 8px 30px #0b102026}
+.ficha .img span{position:absolute;left:10px;bottom:10px;font-size:11px;background:#ffffffd9;color:var(--acc);border-radius:999px;padding:3px 10px;font-weight:500}
+.fd{padding:var(--s3) var(--s4) var(--s3) var(--s1);display:grid;gap:var(--s3);align-content:start}
+.fh{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.fh h3{font-size:var(--t3);font-weight:300;letter-spacing:-.02em}.fh p{margin:4px 0 0;color:var(--mute);font-size:13px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));gap:12px 20px}
+.kv span{display:block;font-size:10.5px;color:var(--mute);font-weight:500;letter-spacing:.08em;text-transform:uppercase}.kv b{font-weight:500;font-size:14.5px}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:stretch}
+.net{border:1px solid var(--hair);border-radius:16px;padding:12px 14px;background:#ffffffb3;font-size:13px}.net b{display:block;font-size:15px;font-weight:500}
+.vs>em{align-self:center;font-style:normal;color:var(--acc);font-size:12px;font-weight:600;letter-spacing:.08em}
+.st{display:inline-block;border-radius:999px;padding:2px 10px;font-size:11px;font-weight:500;margin-top:6px;border:1px solid transparent}
+.PRY{background:var(--acc);color:#fff}.EXM{background:#dfe7fb;color:var(--navy)}.EXI{background:#b8c9f3;color:#0d1b3d}.EXS{background:#eef0f4;color:#4a5470;border-color:#d6dbe5}.SE{background:#fff;color:var(--black);border-color:var(--black)}.SUP{background:#f1f3f7;color:#6b7590}
+.sev{display:inline-block;border-radius:999px;padding:3px 11px;font-size:12px;font-weight:500}.sev.Alta{background:var(--black);color:#fff}.sev.Media{background:var(--acc);color:#fff}.sev.Baja{background:#dfe7fb;color:var(--navy)}
+.todo{background:linear-gradient(135deg,#e9effc,#f4f7ff);border:1px solid #dbe4fa;border-radius:16px;padding:13px 16px;font-size:13.5px}.todo b{color:var(--acc);font-weight:600}
+.nv{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:var(--mute)}
+.empty{padding:36px;text-align:center;color:var(--mute)}
+/* tablas */
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th{color:var(--mute);font-weight:500;text-align:left;padding:14px 10px 10px;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;border-bottom:1px solid var(--hair)}
+td{border-bottom:1px solid #e6ebf5;padding:8px 10px;vertical-align:middle}td.n{text-align:right;font-variant-numeric:tabular-nums}
+tbody tr{cursor:pointer;transition:background .12s}tbody tr:hover td{background:#ffffffb3}tr.sel td{background:#e9effc}
+.th{width:56px;height:56px;border-radius:12px;background:#dfe6f5 no-repeat;display:block}
+.pg{display:flex;gap:8px;align-items:center;justify-content:flex-end;padding:12px 16px;font-size:12.5px;color:var(--mute);flex-wrap:wrap}
+/* gráficos */
+.charts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s2)}.charts>:first-child{grid-row:span 2}@media(max-width:1100px){.charts{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.charts{grid-template-columns:minmax(0,1fr)}.charts>:first-child{grid-row:auto}}
+.ch{padding:var(--s3)}.ch h3{font-size:14px;margin-bottom:13px;color:#fff;font-weight:500;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.chl{display:inline-flex;gap:10px;font-size:11px;color:#aeb9df;font-weight:400;align-items:center}.chl i{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:4px}
+.dk .bar{color:#dfe6ff}.dk .bar:hover span:first-child{color:#fff}.dk .bar .t{background:#ffffff14}.dk .bar b{color:#fff}
+.pk.pk6{grid-template-columns:repeat(6,minmax(0,1fr));margin-bottom:0}@media(max-width:1180px){.pk.pk6{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:640px){.pk.pk6{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.bar{display:grid;grid-template-columns:120px minmax(0,1fr) 50px;gap:10px;align-items:center;font-size:12.5px;margin:8px 0;cursor:pointer}
+.bar .t{height:8px;background:#e3e9f6;border-radius:999px;display:flex;overflow:hidden}.bar .t span{height:100%}
+.bar b{text-align:right;font-weight:500;font-variant-numeric:tabular-nums}
+/* calendario */
+
+/* ---- programación tipo agenda ---- */
+.dk{background:linear-gradient(180deg,#0d1a4d 0%,#0a1334 100%);border:1px solid #ffffff14;border-radius:var(--r);color:#e8edff;box-shadow:0 21px 55px #0a133433}
+.dk h3{font-size:14px;font-weight:500;color:#fff;margin:0}.dk .mu{color:#8f9bc4}
+.pk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s2);margin-bottom:var(--s2)}
+.pk .dk{padding:var(--s3)}.pk small{font-size:12.5px;color:#aeb9df;display:block}.pk b{display:block;font-size:var(--t3);font-weight:300;letter-spacing:-.02em;margin:6px 0 4px;color:#fff}.pk span{font-size:11.5px;color:#8f9bc4}
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s2)}
+.pcal{padding:var(--s3)}
+.ptb{display:flex;align-items:center;gap:var(--s2);flex-wrap:wrap;margin-bottom:var(--s3)}
+.ptb .wk{border:1px solid #ffffff26;border-radius:10px;padding:6px 12px;font-size:12.5px;color:#dfe6ff}
+.ptb .rg{flex:1;text-align:center;font-size:14px;color:#fff}
+.ptb select{background:#ffffff0f;color:#e8edff;border:1px solid #ffffff26;border-radius:10px;padding:7px 10px;font-size:12.5px;font-family:inherit}.ptb select option{color:#0b1020}
+.tg{display:grid;grid-template-columns:52px repeat(6,minmax(0,1fr));position:relative}
+.tg .hd{text-align:center;padding:4px 0 12px;font-size:12px;color:#aeb9df}.tg .hd b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;font-size:15px;color:#fff;font-weight:500;margin-top:4px}
+.tg .hd.today b{background:var(--acc);box-shadow:0 0 0 4px #2747c955}
+.tg .hr{font-size:10.5px;color:#7f8bb5;text-align:right;padding-right:8px;transform:translateY(-6px);height:var(--rh)}
+.tg .col{position:relative;border-left:1px solid #ffffff12;background:repeating-linear-gradient(180deg,#ffffff10 0 1px,transparent 1px var(--rh))}
+.tg .col.today{background-color:#2747c914}
+.tev{hyphens:auto;-webkit-hyphens:auto;position:absolute;border-radius:8px;padding:6px 8px;overflow:hidden;cursor:pointer;border:1px solid var(--bc);background:var(--bg);font-size:11px;line-height:1.3;color:#eef2ff;transition:transform .15s,box-shadow .15s}
+.tev:hover{transform:translateY(-1px);box-shadow:0 8px 21px #0006;z-index:3}.tev.sel{outline:2px solid #fff;z-index:4}
+.tev b{display:block;font-size:11.5px;font-weight:600;color:#fff;display:-webkit-box;-webkit-line-clamp:var(--lc,2);-webkit-box-orient:vertical;overflow:hidden}
+.tev i{font-style:normal;color:#c5cff2;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tev.cp{padding:5px 6px;font-size:10px}.tev.cp b{font-size:10.5px;font-weight:500}.tev .al{white-space:nowrap;display:inline-block;margin-top:3px;font-size:10px;padding:1px 7px;border-radius:999px;background:#0b1020aa;color:#fff;border:1px solid #ffffff33}
+.now{position:absolute;left:52px;right:0;height:0;border-top:1.5px solid #6d8cff;z-index:5}.now:before{content:"";position:absolute;left:-5px;top:-5px;width:9px;height:9px;border-radius:50%;background:#6d8cff}
+.plg{display:flex;gap:var(--s3);justify-content:center;flex-wrap:wrap;margin-top:var(--s3);font-size:12px;color:#c5cff2}.plg span{display:inline-flex;align-items:center;gap:7px}.plg i{width:9px;height:9px;border-radius:50%;background:var(--bc)}
+.pside{display:grid;gap:var(--s2);align-content:start;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1.3fr)}.pside .dk{padding:var(--s3)}
+.pside .hh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:var(--s2)}.pside .hh a{font-size:11.5px;color:#8ea6ff;cursor:pointer}
+.donut{display:grid;grid-template-columns:110px minmax(0,1fr);gap:var(--s3);align-items:center}
+.donut ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:12px;color:#dfe6ff}.donut li{display:flex;align-items:center;gap:8px}.donut li i{width:9px;height:9px;border-radius:3px;background:var(--bc)}.donut li b{margin-left:auto;font-weight:500;color:#fff}
+.up{display:grid;gap:12px}.up>div{display:grid;grid-template-columns:64px minmax(0,1fr) 10px;gap:10px;align-items:center;cursor:pointer;font-size:12px}
+.up small{color:#aeb9df;font-size:11.5px;line-height:1.3}.up p{margin:0;color:#fff;font-size:12.5px;line-height:1.3}.up span{color:#8f9bc4;font-size:11px}.up i{width:8px;height:8px;border-radius:50%;background:var(--bc)}
+.pill{font-size:10.5px;padding:3px 9px;border-radius:7px;border:1px solid #ffffff2e;white-space:nowrap}.pill.k{background:#2747c955;border-color:#6d8cff;color:#fff}.pill.o{color:#aeb9df}
+.pflow{margin-top:var(--s2);padding:var(--s3);display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:var(--s2);align-items:center}
+.pflow h3{font-size:14px}.st5{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:center;position:relative;padding-right:18px}
+.st5 .ic{width:44px;height:44px;border-radius:50%;border:1px solid #6d8cff88;display:grid;place-items:center;color:#8ea6ff}.st5 .ic svg{width:20px;height:20px}
+.st5 b{font-size:12px;font-weight:500;color:#fff;display:block}.st5 small{font-size:11px;color:#8f9bc4;line-height:1.3;display:block}
+.st5:not(:last-child):after{content:"→";position:absolute;right:-6px;top:12px;color:#8f9bc4}
+.pmob{display:none}
+.pmob .day{background:#ffffff08;border:1px solid #ffffff1a;box-shadow:none;min-height:0;margin-bottom:var(--s2)}.pmob .day header{border-color:#ffffff14}.pmob .day header b{color:#aeb9df}.pmob .day header strong{color:#8ea6ff}
+.pmob .ev{background:#ffffff0d;border-color:#ffffff1f;color:#e8edff}.pmob .ev h4{color:#fff}.pmob .ev p{color:#c5cff2}.pmob .ev small{color:#8f9bc4}.pmob .ev.sel{outline:2px solid #fff}.pmob .empty{color:#8f9bc4}.pmob .cal{display:block}
+@media(max-width:1180px){.pside{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pside>:first-child{grid-column:1/-1}.pflow{grid-template-columns:repeat(3,minmax(0,1fr))}.pflow h3{grid-column:1/-1}.st5:after{display:none}}
+@media(max-width:760px){.pcal{padding:var(--s2)}.ptb .wk{display:none}.ptb .rg{flex:1 1 100%;text-align:left}.ptb select{flex:1 1 100%}.pmob .day header{padding:10px 14px}.pcal .tg,.pcal .plg{display:none}.pmob{display:block}.pk{grid-template-columns:repeat(2,minmax(0,1fr))}.pside{grid-template-columns:minmax(0,1fr)}.pflow{grid-template-columns:minmax(0,1fr)}}
+section:has(>.sh){padding-top:var(--s5)}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:13px 21px;margin-top:21px}.dgrid small{display:block;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}.dgrid b{font-weight:500;font-size:14px}
+.dayc{display:flex;gap:5px;flex-wrap:wrap}.dayc button{border:1px solid var(--hair);background:#fff;border-radius:999px;padding:4px 11px;font-size:12px;cursor:pointer;color:var(--ink2);font-family:inherit}.dayc button.on{background:var(--acc);border-color:var(--acc);color:#fff}.dayc button small{opacity:.7;margin-left:4px}
+.leg .ln{width:16px;height:0;border-top:4px solid;border-radius:3px;display:inline-block}
+.abars{display:grid;gap:9px}.abars div{display:grid;grid-template-columns:64px minmax(0,1fr) 34px;gap:8px;align-items:center;font-size:12px;color:#dfe6ff;cursor:pointer}.abars em{height:8px;border-radius:5px;background:#ffffff14;overflow:hidden;display:block}.abars em i{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,#6d8cff,#2747C9)}.abars b{text-align:right;font-weight:500;color:#fff}
+tr.selz td{background:#2747c914}
+.cal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--s2)}
+@media(max-width:1100px){.cal{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:640px){.cal{grid-template-columns:minmax(0,1fr)}}
+.day{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);display:flex;flex-direction:column;min-height:300px}
+.day header{padding:14px 16px 10px;display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--hair)}
+.day header b{font-size:11px;color:var(--mute);font-weight:500;letter-spacing:.12em;text-transform:uppercase}.day header strong{font-size:var(--t3);font-weight:300;color:var(--acc);letter-spacing:-.03em}
+.dl{padding:10px;display:grid;gap:9px;align-content:start}
+.ev{border-radius:14px;padding:10px 12px;background:#ffffffc7;border:1px solid #e3e9f6;position:relative;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.ev:before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:3px;border-radius:3px;background:var(--c)}
+.ev:hover{transform:translateY(-2px);box-shadow:0 10px 26px #2747c91f}.ev.sel{border-color:var(--acc);box-shadow:0 0 0 3px #2747c926}
+.ev small{font-size:10px;color:var(--mute);font-weight:500;letter-spacing:.08em;text-transform:uppercase}.ev h4{font-size:13.5px;margin:3px 0 4px;font-weight:500}
+.ev p{margin:0;font-size:12px;color:var(--ink2)}.ev .bd{margin-top:7px;display:flex;gap:5px;flex-wrap:wrap}
+.b{font-size:10.5px;border-radius:999px;padding:2px 8px;background:#fff;border:1px solid var(--hair);color:var(--ink2)}.b.k{background:var(--black);color:#fff;border-color:var(--black)}
+.det{margin-top:16px;padding:20px 22px;scroll-margin-top:170px}#ficha,#planta{scroll-margin-top:170px}
+.mini{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:10px;margin-top:14px}
+.mc{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px;border:1px solid #e3e9f6;border-radius:16px;padding:8px;cursor:pointer;background:#ffffffc7;transition:box-shadow .15s}.mc:hover{box-shadow:0 8px 22px #2747c91a}
+.mc .im{aspect-ratio:1;border-radius:12px;background:#dfe6f5 no-repeat}.mc h4{font-size:13px;font-weight:500}.mc p{margin:2px 0 0;font-size:12px;color:var(--ink2)}
+/* obra */
+.ueg{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.ueb{border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(14px);border-radius:18px;padding:14px;text-align:left;cursor:pointer;min-height:80px;box-shadow:var(--sh)}
+.ueb b{display:block;font-size:20px;font-weight:400;color:var(--ink)}.ueb span{font-size:12px;color:var(--mute)}.ueb.on{background:var(--acc);border-color:var(--acc)}.ueb.on b,.ueb.on span{color:#fff}
+.warn{border:1px solid var(--black);border-radius:20px;padding:16px 18px;background:#ffffffd9;margin-top:12px}.warn h3{font-size:16px;font-weight:600}.warn ul{margin:8px 0 0;padding-left:18px;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(360px,100%),1fr));gap:12px}
+.oc{display:grid;grid-template-columns:118px minmax(0,1fr);overflow:hidden}.oc .im{aspect-ratio:1;background:#dfe6f5 no-repeat;align-self:start;cursor:zoom-in;margin:8px;border-radius:12px}
+.oc .bd{padding:10px 12px 12px 4px;font-size:13px;display:grid;gap:5px}.oc h4{font-size:15px;font-weight:500}
+/* lightbox y pie */
+.lb{position:fixed;inset:0;background:#0b1020d9;display:none;align-items:center;justify-content:center;z-index:50;padding:20px;backdrop-filter:blur(8px)}
+.lb.on{display:flex}.lb .im{width:min(88vmin,660px);aspect-ratio:1;background:#111 no-repeat;border-radius:20px;box-shadow:0 30px 80px #000a}
+.lb p{color:#fff;position:absolute;bottom:18px;left:0;right:0;text-align:center;font-size:13px}
+footer{margin-top:26px;padding-bottom:22px}
+footer .wrap>div{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);backdrop-filter:blur(18px);padding:18px 22px;display:grid;gap:8px;font-size:11.5px;color:var(--mute);line-height:1.6}
+footer .disc{border-left:2px solid var(--acc);padding-left:12px;color:var(--ink2)}footer b{color:var(--ink);font-weight:600}
+.hide{display:none!important}
+.ftog{display:none}
+body.obra .filters .f:not(.keep),body.obra #fUEw,body.obra .ftog{display:none!important}body.obra .fb{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+@media(max-width:1180px){.filters{position:static}.fb{grid-template-columns:repeat(3,minmax(0,1fr))}.fb .wide{grid-column:span 2}.fb .wide2{grid-column:span 1}.kpis{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:var(--s3)}.kpi:nth-child(4){border-left:0}}
+@media(max-width:820px){.ficha{grid-template-columns:minmax(0,1fr)}.fd{padding:0 var(--s3) var(--s3)}.hb:after{font-size:140px;top:auto;bottom:-20px}}
+@media(max-width:640px){.filters{position:static;margin-top:calc(var(--s3) * -1)}.fb{grid-template-columns:minmax(0,1fr)}.fb .wide,.fb .wide2{grid-column:auto}.ftog{display:inline-flex;justify-self:start}.filters:not(.open) .f:not(.keep){display:none}.search{flex:1 1 100%}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi:nth-child(odd){border-left:0}.kpi:nth-child(4){border-left:1px solid var(--hair)}.oc{grid-template-columns:100px minmax(0,1fr)}.fig{aspect-ratio:auto;height:300px}.hero{padding-top:var(--s3)}body.obra .fb{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap"><div class="hb">
+  <div class="hrow"><div class="logo"><img src="logo.png" alt="Termotécnica Coindustrial"></div>
+  <label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Buscar calle, red, empresa, actividad, responsable…" aria-label="Buscar en todo el tablero"></label></div>
+  <div class="tt"><h1>Coordinación de redes<br><b>y programación de obra</b></h1><p><span class="pill">FRENTE WF6</span><span>Metro Línea 1 · Av. Caracas K18+960 – K23+016 · UE 233 a 243</span></p></div>
+  <nav class="tabs" aria-label="Secciones"><a href="#interferencias" data-t="interferencias">Interferencias <b id="nI">0</b></a><a href="#apiques" data-t="apiques">Apiques <b id="nA">0</b></a><a href="#obra" data-t="obra">Obra <b id="nP">0</b></a></nav>
+</div></div></header>
+<div class="filters"><div class="wrap"><div class="fb">
+  <button class="btn ftog" id="fTog" aria-expanded="false">Filtros</button>
+  <div class="f keep" id="fUEw"><label for="fUE">Unidad de ejecución</label><select id="fUE"></select></div>
+  <div class="f keep"><label for="fCal">Calle / dirección</label><select id="fCal"></select></div>
+  <div class="f keep wide"><label>Especialidad</label><div class="chips" id="fEsp"></div></div>
+  <div class="f wide2"><label>Severidad</label><div class="chips" id="fSev"></div></div>
+  <div class="f"><label for="fEst">Estado de la red</label><select id="fEst"><option value="">Todos</option><option value="PRY">Con red proyectada</option><option value="EX">Con red existente</option><option value="SE">Sin estado en modelo</option></select></div>
+  <div class="f"><label for="fOri">Origen</label><select id="fOri"></select></div>
+  <div class="f"><label for="fCos">Costado</label><select id="fCos"><option value="">Ambos</option><option value="O">Occidental</option><option value="R">Oriental</option></select></div>
+  <div class="f"><label>&nbsp;</label><button class="btn ghost" id="fReset">Limpiar filtros</button></div>
+</div></div></div>
+
+<main>
+<div id="tInterferencias">
+  <section class="wrap"><div class="pk pk6" id="kpis"></div></section>
+  <section class="wrap" id="planta">
+    <div class="sh"><div><h2>Planta de interferencias</h2><p>Planta real a escala con el federado de redes: prenda o apague cada red y su estado (proyectada, existente, a retirar) como en el plano. El corredor se muestra horizontal; la flecha indica el norte. Rueda, pellizco o botones para acercar, arrastre para desplazar, clic en un punto para ver su ficha.</p></div>
+    <div class="chips"><button class="chip on" id="cSev">Por severidad</button><button class="chip" id="cEsp">Por especialidad</button><button class="chip" id="cAp">Zonas de apique</button><button class="btn ghost" id="zIn" aria-label="Acercar">＋</button><button class="btn ghost" id="zOut" aria-label="Alejar">－</button><button class="btn ghost" id="zAll">Todo el frente</button></div></div>
+    <div class="card plan">
+      <div class="ph"><b>PLANTA · K18+960 – K23+016</b><span class="leg" id="leg"></span></div>
+      <div class="lay" id="lay"></div>
+      <div class="fig" id="planF"><canvas id="plan"></canvas><div class="tip" id="tip"></div></div>
+      <div class="pf"><span>Geometría: PLano_Base WF6 y federado de redes FINAL_V004 (acueducto, alcantarillado, ENEL, gas, ETB, Movistar, Tigo, semaforización, losas)</span><span id="dom"></span></div>
+    </div>
+    <div class="card ficha" id="ficha"><div class="empty" style="grid-column:1/-1">Seleccione un punto en la planta o en la tabla para ver la vista 3D y su información.</div></div>
+  </section>
+  <section class="wrap"><div class="sh"><div><h2>Distribución</h2><p>Clic en una barra para filtrar. Una interferencia cuenta para las dos especialidades o empresas involucradas.</p></div></div><div class="charts" id="charts"></div></section>
+  <section class="wrap"><div class="sh"><div><h2>Detalle de interferencias</h2><p id="tSub"></p></div></div>
+    <div class="card"><div class="tbl"><table><thead><tr><th>Vista</th><th>ID</th><th>UE</th><th>Abscisa</th><th>Costado</th><th>Entre calles</th><th>Pila</th><th>Red 1</th><th>Red 2</th><th>Severidad</th><th>Origen</th><th>Prof. aprox.</th><th>Zona apique</th></tr></thead><tbody id="tB"></tbody></table></div><div class="pg" id="tN"></div></div></section>
+</div>
+
+
+<div id="tApiques" class="hide">
+  <section class="wrap"><div class="sh"><div><h2>Plan de apiques</h2><p>Cada zona agrupa puntos a menos de 8 m con red existente o sin estado: un apique manual los verifica todos. Responde al numeral 2 del oficio CCT-ENV-COR-2026-1130.</p></div><span class="tag" id="apC"></span></div>
+  <div class="pk" id="aK"></div>
+  <div class="card plan" style="margin-bottom:var(--s2)"><div class="ph"><b>PLANO DE APIQUES</b><span class="leg" id="aLeg"></span></div>
+    <div class="fig" id="aF"><canvas id="aCv"></canvas><div class="tip" id="aTip"></div></div>
+    <div class="pf"><span>Clic en una zona para ubicarla en la tabla · el número es el consecutivo de la zona</span><span id="aDom"></span></div></div>
+  <aside class="pside" style="margin-bottom:var(--s2)"><div class="dk"><div class="hh"><h3>Zonas por UE</h3></div><div id="aUE" class="abars"></div></div><div class="dk"><div class="hh"><h3>Empresas a convocar</h3></div><div class="up" id="aEmp"></div></div><div class="dk"><div class="hh"><h3>Prioritarias</h3></div><div class="up" id="aTop"></div></div></aside>
+  <div class="card"><div class="tbl"><table><thead><tr><th>Zona</th><th>Prioridad</th><th>UE</th><th>Abscisa</th><th>Costado</th><th>Entre calles</th><th>Pila</th><th>Puntos</th><th>Alta</th><th>Empresas a convocar</th><th>Prof. aprox.</th><th>Estado</th><th></th></tr></thead><tbody id="apT"></tbody></table></div><div class="pg" id="apN"></div></div></section>
+</div>
+
+<div id="tObra" class="hide">
+  <section class="wrap"><div class="sh"><div><h2>¿Dónde va a trabajar?</h2><p>Elija la unidad de ejecución. Puede afinar por calle o especialidad arriba, o buscar por nombre.</p></div></div><div class="ueg" id="oUE"></div></section>
+  <section class="wrap"><div class="sh"><div><h2 id="pT">Programación semanal</h2><p id="pS"></p></div><span class="tag" id="pEj"></span></div>
+  <div class="pk" id="pK"></div>
+  <div class="card plan" style="margin-bottom:var(--s2)"><div class="ph"><b>PLANO DE OBRA · FRENTES DE LA SEMANA</b><div class="dayc" id="oDays"></div></div>
+    <div class="fig" id="oF"><canvas id="oCv"></canvas><div class="tip" id="oTip"></div></div>
+    <div class="pf"><span class="leg" id="oLeg"></span><span id="oDom"></span></div></div>
+  <div class="pgrid"><div class="dk pcal"><div class="ptb"><span class="wk">Semana de obra</span><span class="rg" id="pR"></span><select id="pCu" aria-label="Cuadrilla"></select></div><div class="tg" id="tg"></div><div class="plg" id="pLg"></div><div class="pmob"><div class="cal" id="cal"></div></div></div>
+  <aside class="pside"><div class="dk"><div class="hh"><h3>Actividades por especialidad</h3></div><div class="donut" id="pDo"></div></div><div class="dk"><div class="hh"><h3>Próximas actividades</h3></div><div class="up" id="pUp"></div></div><div class="dk"><div class="hh"><h3>Responsables de la semana</h3></div><div class="up" id="pAt"></div></div></aside></div>
+  <div class="card det hide" id="pDet"></div></section>
+
+</div>
+</main>
+
+<footer><div class="wrap"><div>
+  <div><b>Termotécnica Coindustrial S.A.S.</b> · Coordinación BIM del Frente de Trabajo 6 · Contratista de Metro Línea 1 S.A.S. para vías, urbanismo y redes.</div>
+  <div id="fuente"></div>
+  <div class="disc"><b>Ayuda operativa de consulta.</b> La ubicación, profundidad y estado de las redes provienen de los modelos BIM entregados por ML1 y no han sido verificados en campo. Antes de cualquier excavación se debe confirmar la localización mediante apiques, detección de redes e inspección de cámaras, con los permisos y la coordinación de las empresas de servicios públicos. Esta herramienta no reemplaza los procedimientos HSE del proyecto. Las decisiones y órdenes de ejecución en obra son responsabilidad del residente, inspector o técnico que las imparte.</div>
+</div></div></footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true"><div class="im" id="lbI"></div><p id="lbT"></p></div>
+<script src="app.js"></script>
+</body>
+</html>
