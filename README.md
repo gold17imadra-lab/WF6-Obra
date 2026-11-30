@@ -125,7 +125,8 @@ Se entregó el plan paso a paso a María. **Paso 0:** guardar como `WF6_FED_DEMA
 
 ## 8. Dashboard (HTML/JS hecho a mano)
 
-- Artefacto **privado** (slug `c74ede29-3aa2-4123-8cf1-3b54454083da`, última versión publicada `1795722926-3692`). **No hacerlo público:** muestra geometría de redes de gas y energía (un intento de publicar el 789bbf57 fue denegado por esto).
+- **Publicado en https://wf6-obra.pages.dev** (Cloudflare Pages, desde la carpeta `dashboard/site` de este repo; cada push a `main` lo redespliega). Es **público para los operativos de la WF6**: el link se comparte con el personal de obra y coordinación del frente WF6, con tarjeta OG para redes sociales y mensajería. Contiene geometría de redes de gas y energía, así que el link no debe difundirse fuera de los operativos de la WF6.
+- Versión anterior: artefacto privado de Claude (slug `c74ede29-3aa2-4123-8cf1-3b54454083da`, versión `1795722926-3692`), reemplazado por el sitio de Cloudflare.
 - Archivos: `index.html`, `app.js`, `logo.png`, `data/{wf6,planta,programacion}.json`, `data/redes/{acu,alc,ene,gas,etb,mov,tig,sem,los,meta}.json`.
 - Pestañas: Interferencias, **Obra** (calendario + plano base limpio que se actualiza cada semana con la programación), **Apiques** (plano solo de apiques), Distribución (azul oscuro).
 - Plano desde DXF con escala uniforme y rotación local, capas por red que se encienden/apagan (botón "Capas", clase CSS `lyx`; el renombre `mini`→`lyx` quedó **por verificar** que esté aplicado).
@@ -154,7 +155,7 @@ Directorios de trabajo en el sandbox de Claude.ai (hay que copiarlos a la carpet
 
 - `clash/` — `parse2.py` (XML→pkl), `classify2.py` (clasificación), `geo.py`/`ue2.py` (UE, abscisa, costado, calle), `enrich.py`, `excel3.py` (Matriz), `perfiles*.py`, `cruce.py`/`termo.py` (cruce con informes de Termotécnica), `cortes.py` (XML de cortes), `dashdata.py`/`dashgeo2.py` (datos del dashboard), `htmlmap.py`, `prog.py`/`prog_update.py` (programación). Datos: `clashes_v02_ue.pkl` (28.698 choques; columnas estado1/2, red1/2, clasificacion, origen, dist, punto, UE_BRT, elemento1/2, diametro_m1/2), `WF6_clashes_V02_clasificado.csv`, `UE_BRT_MIXTOS_WF6.csv`, `pilas_estacion.csv`, `calles_estacion.csv`, `centerline.npy`.
 - `plan/` — `explode.py`/`build.py` (DXF → `planta.json`), `fed_explode.py`/`fed2.py`/`fed_build.py` (federado DXF → `redes/*.json`; regex de estado en `fed_build.py`).
-- `dash/site/` — el dashboard publicado.
+- `dashboard/site/` — el dashboard publicado en https://wf6-obra.pages.dev.
 - `ofi/build/` — `oficio.js` (docx-js) que genera la respuesta Word.
 
 **Dependencias:** Python (pandas, numpy, ezdxf, openpyxl, matplotlib), Node (docx), LibreOffice/pandoc para verificar Word, Playwright para probar el dashboard.
@@ -173,7 +174,7 @@ Directorios de trabajo en el sandbox de Claude.ai (hay que copiarlos a la carpet
 2. Resolver los 3 criterios abiertos (sección 7).
 3. Reclasificar, descartar empalmes y armar ficha por punto; reconstruir matriz y dashboard (N1 vs anexo N2).
 4. Recibir IFC y construir el visor 3D por interferencia.
-5. Verificar en el dashboard: renombre `lyx`, última publicación, y mantenerlo privado.
+5. Verificar en el dashboard: renombre `lyx` y última publicación (push a `main` → Cloudflare Pages).
 6. Revisar los 3 NWD enviados por CCT con el oficio (L1T1-1000-000-CON-ED-BIM-MO-0015/0016/0017) y compararlos con este análisis.
 7. Conseguir AT 13 completo; anotar contacto BIM de la EMB que validó el criterio existente/proyectada.
 8. Opcional: sustituir perfiles del Word por cortes de sección con imágenes de Navisworks (fondo blanco).
@@ -184,7 +185,7 @@ Directorios de trabajo en el sandbox de Claude.ai (hay que copiarlos a la carpet
 - **Idioma:** Español para entregables y comunicación; nombres técnicos tal cual aparecen en Navisworks/Revit.
 - **No versionar** (añadir a `.gitignore`): `*.rvt`, `*.nwc`, `*.nwd`, `*.nwf`, `*.xml` pesados (el de 235 MB), `*.pkl`, `*.npy`, `*.dwg`, `*.dxf` grandes, carpetas `01_RVT`, `02_FEDERADO/NWC`, `04_IMAGENES`. Considerar Git LFS si se quieren los DXF.
 - **Sí versionar:** scripts `.py`/`.js`, `dash/site` sin datos sensibles, plantillas, este README, bitácoras y metodología.
-- **Datos sensibles:** el dashboard y los JSON de `redes/` contienen trazado de gas y energía. Mantener el repositorio **privado** y el dashboard compartido solo con personas específicas.
+- **Datos sensibles:** el dashboard y los JSON de `redes/` contienen trazado de gas y energía. El repositorio y el dashboard son **públicos para los operativos de la WF6**; compartir el link solo dentro de ese equipo.
 - Estructura sugerida del repo:
 ```
 INTERFERENCIAS/
