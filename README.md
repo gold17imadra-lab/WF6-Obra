@@ -31,7 +31,7 @@
 - NWC generados (24-nov): 01_EST, 02_PAV, 03_URB, 04_ALC, 05_ACU, 06_ELM, 07_ALP, 08_TEL, 09_GAS (667 MB).
 - Excluidos: 0000-217-EST (error grave al abrir subproyectos), 6200-916-ELM-0007/0008 (versiones anteriores).
 - **Federado de coordinación:** `02_FEDERADO/COORD/WF6_FED_COORD_V01.nwf` (NWD oficial V52 24/11/2026 + 12 NWC del ACC). Foco: red vs red.
-- **Copia de trabajo para la demanda (por crear):** `WF6_FED_DEMANDA_V01.nwf` en `02_FEDERADO\COORD`, para no tocar las pruebas que respaldan la respuesta al oficio.
+- **Copia de trabajo para la demanda (creada 30-nov):** `WF6_FED_COORD_V02.nwf` en `02_FEDERADO\COORD`, para no tocar las pruebas que respaldan la respuesta al oficio.
 
 ### Conjuntos (Navisworks, Manage 2026, UI en español)
 - `01_REDES`: `1.1_EXISTENTE`, `1.2_EXISTENTE_RETIRAR`, `1.3_EXISTENTE_MANTENER` (MAN_*), `1.4_EXISTENTE_TRASLADAR`, `1.5_PROYECTADA` (PRY_*), `1.6_INTERVENIDA_EN_SITIO` (INT_*), `1.7_SIN_ESTADO_EN_MODELO` (SE_*); por red ALC, ACU, ELM, ALP, TEL (por operador), GAS.
@@ -121,7 +121,7 @@ Tolerancia baja (0,01 m) y filtro "solucionable en obra" aplicado **después**, 
 Modelo y versión/fecha, GUID de ambos elementos, imagen, norma incumplida, plano de diseño y revisión, casilla "confirmado en plano".
 
 ### Estado al cierre de la conversación
-Se entregó el plan paso a paso a María. **Paso 0:** guardar como `WF6_FED_DEMANDA_V01.nwf` y restablecer aspectos. **Paso 1:** captura de Conjuntos desplegados (01_REDES → 1.1, 1.3, 1.5, 1.6) para definir qué conjuntos entran en cada prueba. Siguen: Paso 2 (reglas), Paso 3 (tipo/tolerancia), Paso 4 (correr), Paso 5 (exportar XML con ESTADO y reprocesar).
+Se entregó el plan paso a paso a María. **Paso 0:** guardar como `WF6_FED_COORD_V02.nwf` y restablecer aspectos. **Paso 1:** captura de Conjuntos desplegados (01_REDES → 1.1, 1.3, 1.5, 1.6) para definir qué conjuntos entran en cada prueba. Siguen: Paso 2 (reglas), Paso 3 (tipo/tolerancia), Paso 4 (correr), Paso 5 (exportar XML con ESTADO y reprocesar).
 
 ## 8. Dashboard (HTML/JS hecho a mano)
 
